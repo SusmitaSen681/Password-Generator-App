@@ -1,16 +1,20 @@
-# password_generator_app
+# Password Generator
 
-A new Flutter project.
+A small Flutter app that makes a random password from the character types you pick.
 
-## Getting Started
+- Choose uppercase, lowercase, numbers and symbols, and set the length
+- Or type the exact characters you want it to use
+- Copy the result with one tap
 
-This project is a starting point for a Flutter application.
+I later rebuilt this with a saved password list: [Password Generator & Manager](https://github.com/SusmitaSen681/Password-Generator-Manager).
 
-A few resources to get you started if this is your first Flutter project:
+## Run it
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+```bash
+git clone https://github.com/SusmitaSen681/Password-Generator-App.git
+cd Password-Generator-App
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This was written for an older Flutter 2 release, so a recent SDK will ask for a few changes, such as replacing `primary:` in the button styles.
