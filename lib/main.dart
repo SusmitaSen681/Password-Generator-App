@@ -264,7 +264,7 @@ class _MyAppState extends State<MyApp> {
     return List.generate(lengths, (index) {
       final indexRandom = Random.secure().nextInt(chars.length);
       return chars[indexRandom];
-    }).toSet().join('');
+    }).join('');
   }
 
   void reset() {

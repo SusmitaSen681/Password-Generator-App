@@ -207,7 +207,7 @@ class _UserChoiceState extends State<UserChoice> {
       final indexRandom = Random.secure().nextInt(chars.length);
 
       return chars[indexRandom];
-    }).toSet().join('');
+    }).join('');
   }
 
   void reset() {
